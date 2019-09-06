@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Usage]]
+* [[Getting Started]]
 * [[Contributing]]
 * Components
   * [[Background]]
