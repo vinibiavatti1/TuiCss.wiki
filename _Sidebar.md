@@ -1,5 +1,6 @@
 * [[Home]]
 * [[Getting Started]]
+* [[Examples]]
 * [[Contributing]]
 * Components
   * [[Background]]
