@@ -39,3 +39,13 @@ This is a set of windows and panels. The [[Window]] and [[Panel]] are the main c
 This is a demo of some kind of progress bars in the framework. Acess the page [[Progressbar]] to check about it.
 
 <img src="https://i.ibb.co/mF9JWsH/Tui-Css-Progress-Bars.png" width="600" alt="TuiCss progressbar example" />
+
+### Inputs
+To create forms, you need to create inputs. This is an example with most of inputs available in TuiCss.
+
+<img src="https://i.ibb.co/4NqWW45/Tui-Css-Inputs-Example.png" width="600" alt="TuiCss inputs example" />
+
+### Tables
+The framework allows to create tables to create a dataset view. The table has just vertical lines to separate the columns, and you can put hover effect for each line.
+
+<img src="https://i.ibb.co/Y2hhLSG/Tui-Css-Tables-Example.png" width="600" alt="TuiCss tables example" />
