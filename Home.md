@@ -21,6 +21,7 @@ The framework offers many components to create elements like windows, navbars, p
 * [[Fieldset]]
 * [[Grid]]
 * [[Input]]
+* [[Modal]]
 * [[Navbar]]
 * [[Panel]]
 * [[Progressbar]]
