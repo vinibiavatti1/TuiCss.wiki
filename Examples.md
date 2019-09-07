@@ -14,3 +14,15 @@ This is a not functional example of a calculator made in TuiCss. This is similar
 Everyone that turned on a pc already have checked the pc startup frame. This is an example of this frame using TuiCss. This is not similar with MS-DOS, but it could be simulate with the framework.
 
 <img src="https://i.ibb.co/DRDTvBy/Tui-Css-pcstartup.png" width="600" alt="TuiCss pc startup example" />
+
+### Register Window
+Old database applications made to MS-DOS or operational systems like this have some windows with this to register the records. This doesn't work, but it can be a good demo to create your awn window.
+
+<img src="https://i.ibb.co/nDN3Wpj/Tui-Css-Register-Example.png" width="600" alt="TuiCss register example" />
+
+### Turbo Vision
+It could not be missing. This is an example about the [Turbo Vision](https://en.wikipedia.org/wiki/Turbo_Vision) framework. This is the code frame to create C++ applications. Keep calm, you cant compile your code in this example.
+
+<img src="https://i.ibb.co/XL9nd62/Tui-Css-Turbo-Vision-Example.png" width="600" alt="TuiCss register example" />
+
+
