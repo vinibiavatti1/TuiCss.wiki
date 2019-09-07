@@ -18,7 +18,7 @@ Everyone that turned on a pc already have checked the pc startup frame. This is 
 ### Register Window
 Old database applications made to MS-DOS or operational systems like this have some windows with this to register the records. This doesn't work, but it can be a good demo to create your awn window.
 
-<img src="https://i.ibb.co/TkPGHL7/Tui-Css-Register-Example.png" width="600" alt="TuiCss register example" />
+<img src="https://i.ibb.co/s2s4FHN/Tui-Css-Register-Example.png" width="600" alt="TuiCss register example" />
 
 ### Turbo Vision
 It could not be missing. This is an example about the [Turbo Vision](https://en.wikipedia.org/wiki/Turbo_Vision) framework. This is the code frame to create C++ applications. Keep calm, you cant compile your code in this example.
