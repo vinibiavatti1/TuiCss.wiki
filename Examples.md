@@ -49,3 +49,8 @@ To create forms, you need to create inputs. This is an example with most of inpu
 The framework allows to create tables to create a dataset view. The table has just vertical lines to separate the columns, and you can put hover effect for each line.
 
 <img src="https://i.ibb.co/Y2hhLSG/Tui-Css-Tables-Example.png" width="600" alt="TuiCss tables example" />
+
+### Modals
+Modals are windows that blocked the main content forcing the user to select an option. This kind of window normally is actived clicking in some button or link. Check the [[Modal]] page for more details.
+
+<img src="https://i.ibb.co/Tw5RmLF/Tui-Css-modal-example.png" width="600" alt="TuiCss modal example" />
