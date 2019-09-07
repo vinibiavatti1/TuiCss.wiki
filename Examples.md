@@ -3,4 +3,14 @@ Here there are some examples of creations with TuiCss. You can check the sources
 ### BIOS
 BIOS is the basic input/output system that can be access holding some keyboard keys while pc startup.
 
-<img src="https://i.ibb.co/PNByRM1/tuicss-bios.png" width="600" />
+<img src="https://i.ibb.co/PNByRM1/tuicss-bios.png" width="600" alt="TuiCss BIOS example" />
+
+### Pocket Calculator
+This is a not functional example of a calculator made in TuiCss. This is similar of the calculator created with Turbo Vision framework. You can just add or remove numbers, but not make operations with that. This is just an example!
+
+<img src="https://i.ibb.co/449vS9q/Tui-Css-pocket-calculator.png" width="600" alt="TuiCss Pocket Calculator example" />
+
+### PC Startup
+Everyone that turned on a pc already have checked the pc startup frame. This is an example of this frame using TuiCss. This is not similar with MS-DOS, but it could be simulate with the framework.
+
+<img src="https://i.ibb.co/DRDTvBy/Tui-Css-pcstartup.png" width="600" alt="TuiCss pc startup example" />
