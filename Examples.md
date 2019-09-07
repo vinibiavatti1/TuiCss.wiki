@@ -18,11 +18,14 @@ Everyone that turned on a pc already have checked the pc startup frame. This is 
 ### Register Window
 Old database applications made to MS-DOS or operational systems like this have some windows with this to register the records. This doesn't work, but it can be a good demo to create your awn window.
 
-<img src="https://i.ibb.co/nDN3Wpj/Tui-Css-Register-Example.png" width="600" alt="TuiCss register example" />
+<img src="https://i.ibb.co/TkPGHL7/Tui-Css-Register-Example.png" width="600" alt="TuiCss register example" />
 
 ### Turbo Vision
 It could not be missing. This is an example about the [Turbo Vision](https://en.wikipedia.org/wiki/Turbo_Vision) framework. This is the code frame to create C++ applications. Keep calm, you cant compile your code in this example.
 
-<img src="https://i.ibb.co/XL9nd62/Tui-Css-Turbo-Vision-Example.png" width="600" alt="TuiCss register example" />
+<img src="https://i.ibb.co/XL9nd62/Tui-Css-Turbo-Vision-Example.png" width="600" alt="TuiCss turbo vision example" />
 
+### MS Scandisk
+This is the disk checking frame of Windows 98. Its normally was executed when the computer was turned off incorrectly. It is not our case in this example.
 
+<img src="https://i.ibb.co/bj4ntWf/Tui-Css-Scandisk-Example.png" width="600" alt="TuiCss scandisk example" />
