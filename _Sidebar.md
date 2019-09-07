@@ -13,6 +13,7 @@
   * [[Fieldset]]
   * [[Grid]]
   * [[Input]]
+  * [[Modal]]
   * [[Navbar]]
   * [[Panel]]
   * [[Progressbar]]
