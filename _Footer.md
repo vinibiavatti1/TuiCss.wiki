@@ -1,0 +1,1 @@
+Copyright &copy; 2019 Vinícius Reif Biavatti - VBFoundation
