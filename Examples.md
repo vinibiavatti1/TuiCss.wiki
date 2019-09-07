@@ -29,3 +29,13 @@ It could not be missing. This is an example about the [Turbo Vision](https://en.
 This is the disk checking frame of Windows 98. Its normally was executed when the computer was turned off incorrectly. It is not our case in this example.
 
 <img src="https://i.ibb.co/bj4ntWf/Tui-Css-Scandisk-Example.png" width="600" alt="TuiCss scandisk example" />
+
+### Windows and Panels
+This is a set of windows and panels. The [[Window]] and [[Panel]] are the main components used. You can access there to check how to do.
+
+<img src="https://i.ibb.co/vkvsxSj/Tui-Css-Windows-Example.png" width="600" alt="TuiCss window and panel example" />
+
+### Progress Bars
+This is a demo of some kind of progress bars in the framework. Acess the page [[Progressbar]] to check about it.
+
+<img src="https://i.ibb.co/mF9JWsH/Tui-Css-Progress-Bars.png" width="600" alt="TuiCss progressbar example" />
