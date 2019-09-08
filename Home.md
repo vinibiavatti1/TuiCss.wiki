@@ -9,38 +9,7 @@ TuiCss is a framework focused to create web applications using an interface base
 To use the framework in your application is so simple. Just download the **dist** directory of the repository and import the kind of the file (source or minified) of the CSS and JS required archives. Check the page [[Getting Started]] for more details. 
 
 ### Componentes
-The framework offers many components to create elements like windows, navbars, panels, etc. A [[Grid]] is a present component in TuiCss too, thats enables to use a responsive design in the application. A [[Table Grid]] is another component present that can be used to use the old way to make the structure of html. This is a list of the avaialable components:
-
-* [[Background]]
-* [[Border]]
-* [[Button]]
-* [[Checkbox]]
-* [[Date]]
-* [[Divider]]
-* [[Dropdown]]
-* [[Fieldset]]
-* [[Grid]]
-* [[Input]]
-* [[Modal]]
-* [[Navbar]]
-* [[Panel]]
-* [[Progressbar]]
-* [[Radio]]
-* [[Screen]]
-* [[Scrollbar]]
-* [[Shadow]]
-* [[Shortcut]]
-* [[Sidenav]]
-* [[Statusbar]]
-* [[Table]]
-* [[Table Grid]] 
-* [[Tabs]]
-* [[Textarea]]
-* [[Window]]
+The framework offers many components to create elements like windows, navbars, panels, etc. A [[Grid]] is a present component in TuiCss too, thats enables to use a responsive design in the application. A [[Table Grid]] is another component present that can be used to use the old way to make the structure of html. Take a look of available components in the submenu.
 
 ## Styles
-The styles are other features on framework that provide general classes to use like [[Color]] classes, [[Media]] classes to control the elements that will apear or disapear with determinate screen size, and others. This is the list with styles:
-
-* [[Color]]
-* [[Media]]
-* [[Util]]
+The styles are other features on framework that provide general classes to use like [[Color]] classes, [[Media]] classes to control the elements that will apear or disapear with determinate screen size, and others. Take a look of available styles in the submenu.
