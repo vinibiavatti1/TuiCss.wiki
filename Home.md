@@ -12,3 +12,5 @@ The framework offers many components to create elements like windows, navbars, p
 
 ### Styles
 The styles are other features on framework that provide general classes to use like [[Color]] classes, [[Media]] classes to control the elements that will apear or disapear with determinate screen size, and others. Take a look of available styles in the submenu.
+
+> The styles classes dont have the `tui-` prefix, to be easier to call these classes.
