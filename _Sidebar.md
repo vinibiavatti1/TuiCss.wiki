@@ -1,6 +1,7 @@
 * [[Home]]
 * [[Getting Started]]
 * [[Examples]]
+* [[Custom Theme]]
 * [[Contributing]]
 * Components
   * [[Background]]
