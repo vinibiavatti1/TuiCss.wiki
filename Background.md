@@ -1,5 +1,5 @@
 ### Description
-The background component add textures as colors to the elements. This textures are saved in the `images` folder. There 2 types (black and white). This class is common used as background application color.
+The background component add textures as colors to the elements. This textures are saved in the `images` folder. There are 2 types (black and white). This class is normally used to set the background application color.
 
 <img src="https://i.ibb.co/tHJKW9Y/Tui-Css-background-example.png" />
 
