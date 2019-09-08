@@ -11,5 +11,5 @@ To use the framework in your application is so simple. Just download the **dist*
 ### Componentes
 The framework offers many components to create elements like windows, navbars, panels, etc. A [[Grid]] is a present component in TuiCss too, thats enables to use a responsive design in the application. A [[Table Grid]] is another component present that can be used to use the old way to make the structure of html. Take a look of available components in the submenu.
 
-## Styles
+### Styles
 The styles are other features on framework that provide general classes to use like [[Color]] classes, [[Media]] classes to control the elements that will apear or disapear with determinate screen size, and others. Take a look of available styles in the submenu.
