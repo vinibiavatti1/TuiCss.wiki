@@ -35,4 +35,4 @@ This is the table with available classes for this component.
 
 |Class|Description|
 |---|---|
-|.tui-checkbox|Creates a checkbox component|
+|`.tui-checkbox`|Creates a checkbox component|
