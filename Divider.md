@@ -16,5 +16,5 @@ This is the table with available classes for this component.
 
 |Class|Description|
 |---|---|
-|.tui-divider|Creates an white divider|
-|.tui-black-divider|creates a black divider|
+|`.tui-divider`|Creates an white divider|
+|`.tui-black-divider`|creates a black divider|
