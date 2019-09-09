@@ -8,7 +8,7 @@
   * [[Border]]
   * [[Button]]
   * [[Checkbox]]
-  * [[Date]]
+  * [[Datetime]]
   * [[Divider]]
   * [[Dropdown]]
   * [[Fieldset]]
