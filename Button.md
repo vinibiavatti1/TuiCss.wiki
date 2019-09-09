@@ -28,4 +28,4 @@ This is the table with available classes for this component.
 
 |Class|Description|
 |---|---|
-|.tui-button|Set the button style for the element|
+|`.tui-button`|Set the button style for the element|
