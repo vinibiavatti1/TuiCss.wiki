@@ -43,7 +43,7 @@ This is the table with available classes for this component.
 
 |Class|Description|
 |---|---|
-|.tui-border-double|Double border style with 6px|
-|.tui-border-solid|Solid border style with 2px|
-|.tui-border-dotted|Dotted border style with 2px|
-|.tui-border-dashed|Dashed border style with 2px|
+|`.tui-border-double`|Double border style with 6px|
+|`.tui-border-solid`|Solid border style with 2px|
+|`.tui-border-dotted`|Dotted border style with 2px|
+|`.tui-border-dashed`|Dashed border style with 2px|
