@@ -15,4 +15,4 @@ This is the table with available classes for this component.
 
 |Class|Description|
 |---|---|
-|.tui-?|?|
+|`.tui-?`|?|
