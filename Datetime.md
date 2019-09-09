@@ -31,7 +31,11 @@ These are some examples for component:
 The bellow examples show the result using different format types:
 
 ```html
-<span class="tui-datetime" data-format="h:m:s a"></span>
+<span class="tui-datetime" data-format="h:m:s a"></span>       <!-- HH:MM:SS AM/PM -->
+<span class="tui-datetime" data-format="m/d/y h:m:s a"></span> <!-- MM/DD/YYYY HH:MM:SS AM/PM -->
+<span class="tui-datetime" data-format="d/m/y H:m:s"></span>   <!-- DD/MM/YYYY HH:MM:SS -->
+<span class="tui-datetime" data-format="y/m/d H:m:s"></span>   <!-- UTC -->
+<span class="tui-datetime" data-format="y/m/dTH:m:s"></span>   <!-- W3C format -->
 ```
 
 ### Component Classes
