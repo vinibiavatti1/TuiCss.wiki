@@ -1,7 +1,7 @@
 ### Description
 The datetime component is a field that shows the date and the time using the mask format specified. This is generally used in navbars, but it can be used in other elements like statusbar, panel headers, etc.
 
-<img src="?" />
+<img src="https://i.ibb.co/wW3SybP/Tui-Css-datatime-example.png" />
 
 ### Configuration
 This component has a own attribute called `data-format`. The table bellow shows the tokens that can be used in the format:
@@ -32,10 +32,10 @@ The bellow examples show the result using different format types:
 
 ```html
 <span class="tui-datetime" data-format="h:m:s a"></span>       <!-- HH:MM:SS AM/PM -->
-<span class="tui-datetime" data-format="m/d/y h:m:s a"></span> <!-- MM/DD/YYYY HH:MM:SS AM/PM -->
-<span class="tui-datetime" data-format="d/m/y H:m:s"></span>   <!-- DD/MM/YYYY HH:MM:SS -->
-<span class="tui-datetime" data-format="y/m/d H:m:s"></span>   <!-- UTC -->
-<span class="tui-datetime" data-format="y/m/dTH:m:s"></span>   <!-- W3C format -->
+<span class="tui-datetime" data-format="M/d/y h:m:s a"></span> <!-- MM/DD/YYYY HH:MM:SS AM/PM -->
+<span class="tui-datetime" data-format="d/M/y H:m:s"></span>   <!-- DD/MM/YYYY HH:MM:SS -->
+<span class="tui-datetime" data-format="y/M/d H:m:s"></span>   <!-- UTC -->
+<span class="tui-datetime" data-format="y/M/dTH:m:s"></span>   <!-- W3C format -->
 ```
 
 ### Component Classes
