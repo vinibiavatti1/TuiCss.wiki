@@ -77,7 +77,8 @@ This is the table with available classes for this component.
 
 |Class|Description|
 |---|---|
-|.tui-fieldset|Creates a fieldset|
-|.tui-input-fieldset|Round inputs with a fieldset to make an input group|
-|.tui-fieldset-button|Creates a button in the fieldset. Move the button to the left side using `.left` class. Move the button to the bottom using `.bottom` class.|
-|.tui-fieldset-text|Creates a text in the fieldset. Move the text to the right side using `.right` class. Move the text to the top using `.top` class.|
+|`.tui-fieldset`|Creates a fieldset|
+|`.tui-input-fieldset`|Round inputs with a fieldset to make an input group|
+|`.tui-fieldset-button`|Creates a button in the fieldset. Move the button to the left side using `.left` class. Move the button to the bottom using `.bottom` class.|
+|`.tui-fieldset-text`|Creates a text in the fieldset. Move the text to the right side using `.right` class. Move the text to the top using `.top` class.|
+|`no-legend`|Fix the fieldset with no legend, to create a space between the fieldset and the top of the window|
