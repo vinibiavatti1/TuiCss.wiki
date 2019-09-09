@@ -38,17 +38,17 @@ This is the table with available classes for this component.
 
 |Class|Description|
 |---|---|
-|.tui-bg-blue-black|Se the background with blue black color|
-|.tui-bg-blue-white|Se the background with blue white color|
-|.tui-bg-green-black|Se the background with green black color|
-|.tui-bg-green-white|Se the background  with green white color|
-|.tui-bg-cyan-black|Se the background with cyan black color|
-|.tui-bg-cyan-white|Se the background with cyan white color|
-|.tui-bg-red-black|Se the background  with red black color|
-|.tui-bg-red-white|Se the background  with red white color|
-|.tui-bg-purple-black|Se the background with purple black color|
-|.tui-bg-purple-white|Se the background with purple white color|
-|.tui-bg-yellow-black|Se the background with yellow black color|
-|.tui-bg-yellow-white|Se the background with yellow white color|
-|.tui-bg-orange-black|Se the background with orange black color|
-|.tui-bg-orange-white|Se the background with orange white color|
+|`.tui-bg-blue-black`|Se the background with blue black color|
+|`.tui-bg-blue-white`|Se the background with blue white color|
+|`.tui-bg-green-black`|Se the background with green black color|
+|`.tui-bg-green-white`|Se the background  with green white color|
+|`.tui-bg-cyan-black`|Se the background with cyan black color|
+|`.tui-bg-cyan-white`|Se the background with cyan white color|
+|`.tui-bg-red-black`|Se the background  with red black color|
+|`.tui-bg-red-white`|Se the background  with red white color|
+|`.tui-bg-purple-black`|Se the background with purple black color|
+|`.tui-bg-purple-white`|Se the background with purple white color|
+|`.tui-bg-yellow-black`|Se the background with yellow black color|
+|`.tui-bg-yellow-white`|Se the background with yellow white color|
+|`.tui-bg-orange-black`|Se the background with orange black color|
+|`.tui-bg-orange-white`|Se the background with orange white color|
