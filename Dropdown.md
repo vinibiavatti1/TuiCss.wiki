@@ -35,5 +35,5 @@ This is the table with available classes for this component.
 
 |Class|Description|
 |---|---|
-|.tui-dropdown|Creates a dropdown action|
-|.tui-dropdown-content|Defines the content of dropdown|
+|`.tui-dropdown`|Creates a dropdown action|
+|`.tui-dropdown-content`|Defines the content of dropdown|
