@@ -43,4 +43,4 @@ This is the table with available classes for this component.
 
 |Class|Description|
 |---|---|
-|.tui-datetime|Creates a datetime field in the right side of the base element|
+|`.tui-datetime`|Creates a datetime field in the right side of the base element|
