@@ -2,7 +2,7 @@
 
 TuiCss is a framework focused to create web applications using an interface based in ASCII table, like MS-DOS applications. This kind of interface is very eligible because the ultra-contrast colors used and the less effects of the elements. The main framework thats is following to develop TuiCss is <a href="https://en.wikipedia.org/wiki/Turbo_Vision">Turbo Vision Framework</a> with some techniques with [box-drawing characters](https://en.wikipedia.org/wiki/Box-drawing_character), but some others frameworks were checked too, like [curses](https://en.wikipedia.org/wiki/Curses_(programming_library)), [ncurses](https://en.wikipedia.org/wiki/Ncurses), [Newt](https://en.wikipedia.org/wiki/Newt_(programming_library)), etc. Check the [[Examples]] page to see some creations!
 
-<img src="https://image.ibb.co/gdAYN9/tuiCSS.png" width="600">
+<img src="https://i.ibb.co/zhJMy1h/Tui-Css-home.png" width="600">
 
 ### Getting Started
 To use the framework in your application is so simple. Just download the **dist** directory of the repository and import the kind of the file (source or minified) of the CSS and JS required archives. Check the page [[Getting Started]] for more details. 
