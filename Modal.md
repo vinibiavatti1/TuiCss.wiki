@@ -1,5 +1,5 @@
 ### Description
-Modals are windows that blocked the main content to request some data from the user. The framework has some scripts to control this action. 
+Modals are windows that blocked the main content to request some data from the user. The framework has some scripts to control this action. There is an example in the [[Examples]] page with a functional modal window.
 
 <img src="https://uploaddeimagens.com.br/images/002/333/980/full/TuiCss_modal_example.png?1568132199" />
 
