@@ -12,7 +12,7 @@ These are some examples for component:
     ...
 </html>
 
-<!-- Scroll Tui style removed -->
+<!-- Scroll tui style removed -->
 <html class="no-tui-scroll">
     ...
 </html>
@@ -30,4 +30,4 @@ This is the table with available classes for this component.
 |`.tui-scroll-yellow`|Change the scrollbar color to yellow|
 |`.tui-scroll-white`|Change the scrollbar color to white|
 |`.tui-scroll-orange`|Change the scrollbar color to orange|
-|`.no-tui-scroll`|Removes the Tui scroll style|
+|`.no-tui-scroll`|Removes the tui scroll style|
