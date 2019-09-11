@@ -9,7 +9,25 @@ These are some examples for component:
 > Note: The radio button html structure needs to be followed to works. The style will not be applied if the class was used in the input element only.
 
 ```html
+<!-- Default -->
+<label class="tui-radio">Default
+    <input type="radio" name="group" />
+    <span></span>
+</label>
 
+<!-- Checked -->
+<label class="tui-radio">Checked
+    <input type="radio" name="group" checked />
+    <span></span>
+</label>
+
+<!-- Fieldset Group -->
+<fieldset class="tui-input-fieldset">
+    <label class="tui-radio">Radio
+        <input type="radio" name="group" />
+        <span></span>
+    </label>
+</fieldset>
 ```
 
 ### Component Classes
