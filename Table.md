@@ -26,8 +26,8 @@ These are some examples for component:
     </tfoot>
 </table>
 
-<!-- Table hover -->
-<table class="tui-table hover">
+<!-- Table hovered -->
+<table class="tui-table hovered-cyan">
     ...
 </table>
 
@@ -43,7 +43,14 @@ This is the table with available classes for this component.
 |Class|Description|
 |---|---|
 |`.tui-table`|Creates a tui table|
-|`.hover`|Creates an hover table style|
+|`.hovered-blue`|Creates a blue hover table style|
+|`.hovered-green`|Creates a green hover table style|
+|`.hovered-cyan`|Creates a cyan hover table style|
+|`.hovered-red`|Creates a red hover table style|
+|`.hovered-purple`|Creates a purple hover table style|
+|`.hovered-yellow`|Creates a yellow hover table style|
+|`.hovered-white`|Creates a white hover table style|
+|`.hovered-orange`|Creates a orange hover table style|
 |`.striped-blue`|Creates a blue striped table style|
 |`.striped-green`|Creates a green striped table style|
 |`.striped-cyan`|Creates a cyan striped table style|
