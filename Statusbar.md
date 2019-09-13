@@ -7,6 +7,7 @@ The status bar component represents some quick actions or shows some texts to th
 These are some examples for component:
 
 ```html
+<!-- Example -->
 <div class="tui-statusbar">
     <ul>
         <li><a href="#!"><span class="red-168-text">F1</span> Help</a></li>
