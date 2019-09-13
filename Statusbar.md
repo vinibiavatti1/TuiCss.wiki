@@ -13,6 +13,7 @@ These are some examples for component:
         <li><a href="#!"><span class="red-168-text">F1</span> Help</a></li>
         <span class="tui-statusbar-divider"></span>
         <li><a href="#!"><span class="red-168-text">F10</span> Menu</a></li>
+        ...
     </ul>
 </div>
 ```
