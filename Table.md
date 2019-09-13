@@ -32,7 +32,7 @@ These are some examples for component:
 </table>
 
 <!-- Table striped -->
-<table class="tui-table striped">
+<table class="tui-table striped-purple">
     ...
 </table>
 ```
@@ -44,4 +44,11 @@ This is the table with available classes for this component.
 |---|---|
 |`.tui-table`|Creates a tui table|
 |`.hover`|Creates an hover table style|
-|`.striped`|Creates a striped table style|
+|`.striped-blue`|Creates a blue striped table style|
+|`.striped-green`|Creates a green striped table style|
+|`.striped-cyan`|Creates a cyan striped table style|
+|`.striped-red`|Creates a red striped table style|
+|`.striped-purple`|Creates a purple striped table style|
+|`.striped-yellow`|Creates a yellow striped table style|
+|`.striped-white`|Creates a white striped table style|
+|`.striped-orange`|Creates a orange striped table style|
