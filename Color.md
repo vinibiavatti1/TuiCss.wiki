@@ -4,7 +4,7 @@ There are two different colors types for tui applications: `255` colors and `168
 ### Colors
 The available colors for tui are:
 
-#### 168 (A8) Colors:
+168 (A8) Colors:
 
 |Color|Rgb|Hex|
 |---|---|---|
@@ -18,7 +18,7 @@ The available colors for tui are:
 |`.white-168`|168, 168, 168|#A8A8A8|
 |`.orange-168`|168, 86, 0|#A85600|
 
-#### 255 (FF) Colors:
+255 (FF) Colors:
 
 |Color|Rgb|Hex|
 |---|---|---|
