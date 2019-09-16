@@ -16,7 +16,7 @@ These are some examples for component:
 <div class="tui-window">
     <fieldset class="tui-fieldset">
         <legend class="center">Window</legend>
-        <textarea class="tui-textarea" rows="4" style="overflow: scroll;">
+        <textarea class="tui-textarea" rows="4">
             ...
         </textarea>
     </fieldset>
