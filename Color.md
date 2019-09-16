@@ -31,3 +31,12 @@ These are the base color tables, and can be used for styling texts, borders, hov
 |`.yellow-255`|255, 255, 0|#FFFF00|
 |`.white-255`|255, 255, 255|#FFFFFF|
 |`.orange-255`|255, 168, 0|#FFA800|
+
+### Quicks
+This table shows the quick classes for black and white. It can be used for replace `<color>` marker too.
+
+|Color|Rgb|Hex|
+|---|---|---|
+|`.black`|0, 0, 0|#000000|
+|`.white`|255, 255, 255|#FFFFFF|
+
