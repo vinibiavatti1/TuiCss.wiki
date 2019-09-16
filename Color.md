@@ -8,6 +8,10 @@ These are the base color tables, and can be used for styling texts, borders, hov
 
 |Class|Rgb|Hex|
 |---|---|---|
+|`.black-168`|0, 0, 0|<div style='background-color: red; width: 100px; height: 100px'></div>|
+
+|Class|Rgb|Hex|
+|---|---|---|
 |`.black-168`|0, 0, 0|#000000|
 |`.blue-168`|0, 0, 168|#0000A8|
 |`.green-168`|0, 168, 0|#00A800|
