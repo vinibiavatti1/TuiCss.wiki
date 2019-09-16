@@ -21,6 +21,7 @@ Util classes are used for miscellaneous and quick things. Check the table below:
 |`.absolute`||
 |`.relative`||
 |`.static`||
+|`.no-shadow`||
 |`.no-padding`||
 |`.content`||
 |`.disable-select`||
