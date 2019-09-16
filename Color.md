@@ -1,0 +1,2 @@
+### Description
+There are two different colors types for tui applications: 255 colors and 168 colors. These are the same colors used in MS-DOS applications. The framework provides many usefull classes to change the color style of the elements.
