@@ -2,7 +2,7 @@
 There are two different colors types for tui applications: `255` colors and `168` colors. These are the same colors used in MS-DOS applications, except the orange color thats was added just for this framework as a plus color. The framework provides many usefull classes to change the color style of the elements. Check the color structure class and the color table below.
 
 ### Colors
-These are the base color tables, and can be used for styling texts, borders, hovered effects, etc. Replace `<color>` marks for the other styles by some color of these tables below.
+These are the base color tables, and can be used for styling texts, borders, hovered effects, etc. Replace `<color>` markers for the other styles by some color of these tables below.
 
 168 (A8) Colors:
 
