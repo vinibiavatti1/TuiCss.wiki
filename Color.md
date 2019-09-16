@@ -6,7 +6,7 @@ These are the base color tables, and can be used for styling texts, borders, hov
 
 168 (A8) Colors:
 
-|Color|Rgb|Hex|
+|Class|Rgb|Hex|
 |---|---|---|
 |`.black-168`|0, 0, 0|#000000|
 |`.blue-168`|0, 0, 168|#0000A8|
@@ -20,7 +20,7 @@ These are the base color tables, and can be used for styling texts, borders, hov
 
 255 (FF) Colors:
 
-|Color|Rgb|Hex|
+|Class|Rgb|Hex|
 |---|---|---|
 |`.black-255`|0, 0, 0|#000000|
 |`.blue-255`|0, 0, 255|#0000FF|
@@ -40,3 +40,14 @@ This table shows the quick classes for black and white. It can be used for repla
 |`.black`|0, 0, 0|#000000|
 |`.white`|255, 255, 255|#FFFFFF|
 
+### Styles
+The color classes can be used together with suffixes to change other styles.
+
+|Class|Description|
+|---|---|
+|`<color>`|Changes the background color|
+|`<color>-text`|Changes the foreground color|
+|`<color>-border`|Changes the border color|
+|`<color>-hover`|Changes the background hovered color|
+|`<color>-text-hover`|Changes the foreground hovered color|
+|`<color>-border-hover`|Changes the border hovered color|
