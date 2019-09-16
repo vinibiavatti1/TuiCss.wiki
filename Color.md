@@ -51,3 +51,17 @@ The color classes can be used together with suffixes to change other styles.
 |`<color>-hover`|Changes the background hovered color|
 |`<color>-text-hover`|Changes the foreground hovered color|
 |`<color>-border-hover`|Changes the border hovered color|
+
+### Theme
+There are theme classes in the framework to be used following a theme. The theme colors can be changed in the `variables.scss` file and the framework needs to be re-compiled. These classes can be used replacing the `<code>` marker too, for other styles.
+
+> Note: These colors are not used in any component, so, it is just used for theme style pattern.
+
+|Class|Rgb|Hex|
+|---|---|---|
+|`.primary`|0, 0, 168|#0000A8|
+|`.secondary`|168, 168, 168|#A8A8A8|
+|`.success`|0, 168, 0|#00A800|
+|`.danger`|168, 0, 0|#A80000|
+|`.warning`|168, 168, 0|#A8A800|
+|`.info`|0, 168, 168|#00A8A8|
