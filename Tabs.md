@@ -22,7 +22,7 @@ These are some examples for component:
 </div>
 ```
 
-### Attributes
+### Configuration
 For this component there is an specified attribute. Use `data-tui-content` to reference the content element that will be showed when the tab get actived.
 
 ### Component Classes
