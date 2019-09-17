@@ -30,7 +30,7 @@ After install the project, you can compile the sources using this gulp command:
 $ npm run build
 ```
 
-Or use the shortcut:
+Or use the shortcut: (This method needs the global gulp installed)
 
 ```
 $ gulp
