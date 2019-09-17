@@ -15,8 +15,8 @@ There are theme css classes in the project but this classes are not used in the 
 
 ```scss
 /* Theme */
-$primary: rgb(255, 255, 255);
-$secondary: rgb(0, 0, 168);
+$primary: rgb(0, 0, 168);
+$secondary: rgb(168, 168, 168);
 $success: rgb(0, 168, 0);
 $danger: rgb(168, 0, 0);
 $warning: rgb(168, 168, 0);
