@@ -7,7 +7,7 @@ TuiCss needs the JQuery to works with the script. To import JQuery, you can down
 
 ### TuiCss Import
 
-To use TuiCss framework in your web application, you need just to import the files in your html pages. The files are in dist folder. The folder has this structure:
+To use TuiCss library in your web application, you need just to import the files in your html pages. The files are in dist folder. The folder has this structure:
 
 ```
 dist  
