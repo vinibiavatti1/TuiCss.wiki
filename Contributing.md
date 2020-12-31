@@ -40,3 +40,6 @@ The `dist` folder will be cleaned, and the compiled files will be created in thi
 
 ### New Features
 To create new features to the project, you can't forget to import the created files in the `src/tuicss.scss` source. This is the entry source that will be used to compile the project.
+
+### Tools
+I really recommend to use [VSCode](https://code.visualstudio.com/) as the editor for the project, to be sure that the programming style will be kept.
