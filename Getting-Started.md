@@ -1,13 +1,14 @@
-### Dependency
-TuiCss needs the JQuery to works with the script. To import JQuery, you can download or get this from CDN. This is the import code using Jquery from CDN:
-
-```html
-<script src="https://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
+### NPM
+To install TuiCss package into your project you can use the following command:
+```bash
+$ npm install tuicss
 ```
 
-### TuiCss Import
+### Download
+If you are not using NPM, you can just download the repository content to your project.
 
-To use TuiCss library in your web application, you need just to import the files in your html pages. The files are in dist folder. The folder has this structure:
+### Importation
+To use the library in your web application, you need just to import the files into your html pages with the html importation directives. The files are localizated in dist folder, and this folder has this structure:
 
 ```
 dist  
@@ -19,7 +20,7 @@ dist
   \- tuicss.min.js  
 ```
 
-Get this folder and put in you application structure. After this, choose the file to import (source or minified). This is an example of import code:
+If you downloaded the TuiCss, you just need the content of this folder. Put this folder in you application structure, and after this, choose the file to import (source or minified). This is an example of importation code:
 
 ```html
 <link rel="stylesheet" href="dist/tuicss.min.css"/>
