@@ -1,5 +1,5 @@
 ### Description
-The tabs is a common component in tui, and it can be found in BIOS. There is an example about it in [[Examples]] page.
+The tabs is used to hide some content, and to allow the uses select the content he wants to check. An example of the usage of it can be found in the BIOS example. Check also the [[Examples]] page to see how it works.
 
 <img src="https://uploaddeimagens.com.br/images/002/348/725/full/TuiCss_tabs_example.png?1568648288" />
 
