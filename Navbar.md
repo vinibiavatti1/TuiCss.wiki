@@ -1,5 +1,5 @@
 ### Description
-The navbar is localized at the top of the page. By default, the navbar is fixed, but can be changed with display classes. See [[Global]] page for it. There is a navbar in Turbo Vision example. Check the [[Examples]] page for it.
+The navbar is localized at the top of the page. By default, the navbar is fixed, but can be changed with display classes. See [[Util]] page for it. There is a navbar in Turbo Vision example. Check the [[Examples]] page for it.
 
 <img src="https://uploaddeimagens.com.br/images/002/335/563/full/TuiCss_navbar_example.png?1568158285" />
 
