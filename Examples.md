@@ -56,3 +56,9 @@ The framework allows to create tables to create a dataset view. The table has ju
 Modals are windows that blocked the main content forcing the user to select an option. This kind of window normally is actived clicking in some button or link. Check the [[Modal]] page for more details.
 
 <img src="https://i.ibb.co/Tw5RmLF/Tui-Css-modal-example.png" width="600" alt="TuiCss modal example" />
+
+### Charts
+This example shows some horizontal and vertical charts created with TuiCss. Check the [[Chart]] page for more details.
+
+<img src="https://uploaddeimagens.com.br/images/003/019/362/full/Tuicss_Charts.png?1609636576" width="600" alt="TuiCss chart example" />
+
