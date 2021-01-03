@@ -1,5 +1,5 @@
 ### Description
-The table grid is an old component thats was used to make the html structure. This is used to create bordered structures or to have a better experience to create tui layouts. An example with this component is BIOS. Check it in [[Examples]] page.
+The table grid uses the old concept to create HTML layout. This component uses the table to create the structure. This is most used to make some bordered panels or to have a better experience to create tui layouts. An example with this component is BIOS. Check it in [[Examples]] page.
 
 <img src="https://uploaddeimagens.com.br/images/002/348/702/full/TuiCss_table_grid_example.png?1568647545" />
 
