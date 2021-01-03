@@ -5,7 +5,11 @@ TuiCss is a library focused to create web applications using an interface based 
 <img src="https://raw.githubusercontent.com/vinibiavatti1/TuiCss/develop/resources/TUICSS%20Demo.png" width="676">
 
 ### Getting Started
-To use this library in your application is so simple. Just download the **dist** directory of the repository and import the kind of the file (source or minified) of the CSS and JS required archives. Check the page [[Getting Started]] for more details. 
+To use this library in your application is so simple. Just download the **dist** directory of the repository and import the kind of the file (source or minified) of the CSS and JS required archives. You can use also the NPM package manager to require the tuicss dependency to your project. Use the command below to add in the prompt. For more details, please check the page [[Getting Started]].
+
+```bash
+$ npm install tuicss
+``` 
 
 ### Componentes
 The library offers many components to create elements like windows, navbars, panels, etc. A [[Grid]] is a present component in TuiCss too, thats enables to use a responsive design in the application. A [[Table Grid]] is another component present that can be used to use the old way to make the structure of html. Take a look of available components in the submenu.
