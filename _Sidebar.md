@@ -7,6 +7,7 @@
   * [[Background]]
   * [[Border]]
   * [[Button]]
+  * [[Chart]]
   * [[Checkbox]]
   * [[Datetime]]
   * [[Divider]]
