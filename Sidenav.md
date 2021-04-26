@@ -1,5 +1,5 @@
 ### Description
-The sidenav component is included just in the framework. It is not a tui component available in the old times. The sidenav is a menu in the left or right side of the screen, and this is activated by clicking in a button. There is a sidenav in the Turbo Vision example. Check the [[Example]] page.
+The sidenav component is included just in the framework. It is not a tui component available in the old times. The sidenav is a menu in the left or right side of the screen, and this is activated by clicking in a button. There is a sidenav in the Turbo Vision example. Check the [[Examples]] page.
 
 <img src="https://uploaddeimagens.com.br/images/002/343/051/full/TuiCss_sidenav_example.png?1568389803" />
 
