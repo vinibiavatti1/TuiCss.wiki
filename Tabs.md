@@ -12,7 +12,7 @@ These are some examples for component:
     <ul>
         <li><a class="tui-tab active" data-tab-content="tab-1-content">Tab 1</a></li>
         <li><a class="tui-tab" data-tab-content="tab-2-content">Tab 2</a></li>
-        <li><a class="tui-tab disabled" data-tab-content="tab-3-content">Tab 3</a></li>
+        <li><a class="tui-tab disabled" data-tab-content="tab-3-content">Disabled</a></li>
     </ul>
 </div>
 <div id="tab-1-content" class="tui-tab-content">
