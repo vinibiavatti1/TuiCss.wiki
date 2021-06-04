@@ -10,6 +10,9 @@ These are some examples for component:
 <!-- Text -->
 <input class="tui-input" type="text" />
 
+<!-- Disabled Text -->
+<input class="tui-input disabled" disabled type="text" />
+
 <!-- Number -->
 <input class="tui-input" type="number" />
 
@@ -46,6 +49,9 @@ These are some examples for component:
 
 <!-- Textarea -->
 <textarea class="tui-input"></textarea>
+
+<!-- Disabled Textarea -->
+<textarea class="tui-input disabled" disabled></textarea>
 
 <!-- Multiple -->
 <select multiple class="tui-input">
