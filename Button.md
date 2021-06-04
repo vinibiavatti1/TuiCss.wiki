@@ -8,19 +8,22 @@ These are some examples for button component.
 
 ```html
 <!-- Default -->
-<button class="tui-button">Default</button>
+<button class="tui-button">Button</button>
 
-<!-- Custom Color -->
-<button class="tui-button red-168 white-text">Custom</button>
+<!-- Input -->
+<input type="button" class="tui-button" value="Input" />
 
 <!-- Anchor -->
 <a href="#!" class="tui-button">Anchor</a>
 
+<!-- Custom Color -->
+<button class="tui-button red-168 white-text">Custom</button>
+
+<!-- Disabled -->
+<button class="tui-button red-168 white-text disabled">Disabled</button>
+
 <!-- Focused -->
 <button class="tui-button" autofocus>Focused</button>
-
-<!-- Input -->
-<input type="button" class="tui-button" value="Input" />
 ```
 
 ### Component Classes
