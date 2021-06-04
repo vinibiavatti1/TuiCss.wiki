@@ -17,6 +17,11 @@ Everyone that turned on a pc already have checked the pc startup frame. This is 
 
 <img src="https://i.ibb.co/DRDTvBy/Tui-Css-pcstartup.png" width="600" alt="TuiCss pc startup example" />
 
+### Forecast
+A Forecast window example made with TuiCss progress bars, buttons and panels.
+
+<img src="https://uploaddeimagens.com.br/images/003/274/665/full/TuiCss_Forecast.png?1622832680" width="600" alt="TuiCss BIOS example" />
+
 ### Register Window
 Old database applications made to MS-DOS or operational systems like this have some windows with this to register the records. This doesn't work, but it can be a good demo to create your awn window.
 
