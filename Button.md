@@ -1,7 +1,7 @@
 ### Description
 The button component is used to create an input action for user. This component can be used with `button`, `anchor` or `input[type=button]` elements in html page.
 
-<img src="https://uploaddeimagens.com.br/images/003/274/620/full/TuiCss_Buttons.png?1622831791" />
+<img src="https://uploaddeimagens.com.br/images/003/274/636/full/TuiCss_Buttons.png?1622832066" />
 
 ### Code Examples
 These are some examples for button component.
@@ -17,10 +17,10 @@ These are some examples for button component.
 <a href="#!" class="tui-button">Anchor</a>
 
 <!-- Custom Color -->
-<button class="tui-button red-168 white-text">Custom</button>
+<button class="tui-button orange-168 white-text">Custom</button>
 
 <!-- Disabled -->
-<button class="tui-button red-168 white-text disabled">Disabled</button>
+<button class="tui-button red-168 white-text disabled" disabled>Disabled</button>
 
 <!-- Focused -->
 <button class="tui-button" autofocus>Focused</button>
