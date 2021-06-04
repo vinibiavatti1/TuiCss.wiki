@@ -32,5 +32,5 @@ This is the table with available classes for this component.
 |---|---|
 |`.tui-tabs`|Creates a tabs menu|
 |`.tui-tab`|Creates a tab. Use `data-tab-content` attribute in the tag with the content element id|
-|`.active`|Actives the tab. Use it for default tab selected|
+|`.active`|Actives the tab. Use it for default selected tab|
 |`.tui-tab-content`|Represents the element as the tab content|
