@@ -1,23 +1,27 @@
 ### Description
 The tabs is used to hide some content, and to allow the uses select the content he wants to check. An example of the usage of it can be found in the BIOS example in [[Examples]] page.
 
-<img src="https://uploaddeimagens.com.br/images/002/348/725/full/TuiCss_tabs_example.png?1568648288" />
+<img src="https://raw.githubusercontent.com/vinibiavatti1/TuiCss/master/resources/TuiCss%20Tabs.png" />
 
 ### Code Examples
 These are some examples for component:
 
 ```html
-<!-- Two tabs example -->
+<!-- Tabs example -->
 <div class="tui-tabs">
     <ul>
         <li><a class="tui-tab active" data-tab-content="tab-1-content">Tab 1</a></li>
         <li><a class="tui-tab" data-tab-content="tab-2-content">Tab 2</a></li>
+        <li><a class="tui-tab disabled" data-tab-content="tab-3-content">Tab 3</a></li>
     </ul>
 </div>
 <div id="tab-1-content" class="tui-tab-content">
     ...
 </div>
 <div id="tab-2-content" class="tui-tab-content">
+    ...
+</div>
+<div id="tab-3-content" class="tui-tab-content">
     ...
 </div>
 ```
