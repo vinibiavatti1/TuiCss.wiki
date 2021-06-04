@@ -1,7 +1,7 @@
 ### Description
 The button component is used to create an input action for user. This component can be used with `button`, `anchor` or `input[type=button]` elements in html page.
 
-<img src="https://uploaddeimagens.com.br/images/002/328/826/full/TuiCss_button_example.png?1567965564" />
+<img src="https://uploaddeimagens.com.br/images/003/274/620/full/TuiCss_Buttons.png?1622831791" />
 
 ### Code Examples
 These are some examples for button component.
