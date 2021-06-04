@@ -62,3 +62,7 @@ This example shows some horizontal and vertical charts created with TuiCss. Chec
 
 <img src="https://uploaddeimagens.com.br/images/003/019/362/full/Tuicss_Charts.png?1609636576" width="600" alt="TuiCss chart example" />
 
+### Tabs
+You can find a tab example too that shows a simple pane with tabs and a disabled tab
+
+<img src="https://uploaddeimagens.com.br/images/003/019/362/full/Tuicss_Charts.png?1609636576" width="600" alt="TuiCss chart example" />
