@@ -1,7 +1,7 @@
 ### Description
 To create inputs with TUI style, there is the class `.tui-input`. For checkboxes and radio buttons, it needs to have a specific structure specified in the [[Checkbox]] or [[Radio]] pages, but you can check some examples here too. The image example is available in the [[Examples]] page.
 
-<img src="https://uploaddeimagens.com.br/images/002/333/956/full/TuiCss_inputs_example.png?1568131772" />
+<img src="https://raw.githubusercontent.com/vinibiavatti1/TuiCss/2.1.0/resources/TuiCss%20Form.png" width="600px" />
 
 ### Code Examples
 These are some examples for component:
