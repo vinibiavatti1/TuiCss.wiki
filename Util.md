@@ -24,6 +24,7 @@ Util classes are used for miscellaneous and quick things. Check the table below:
 |`.no-shadow`|Removes the shadow of some element|
 |`.no-padding`|Removes the padding of some element|
 |`.content`|Put a 12px padding for all sides in some element|
+|`.disabled`|Disabled style class for components that allow the disabled state|
 |`.disable-select`|Quick `user-select: none` style|
 |`.cursor-pointer`|Quick `cursor: pointer` style|
 |`.cursor-default`|Quick `cursor: default` style|
