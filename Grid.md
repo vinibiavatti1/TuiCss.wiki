@@ -1,5 +1,5 @@
 ### Description
-The grid component is used to create responsive web applications. You controle the layout using the classes `.container`, `.row`, `.col`, and others. To change the default media queries, check the `variables.scss` file. The `.s`, `.m` and `.l` classes control the device size to consider the correct amount of columns. Check the classes table for more details.
+The grid component is used to create responsive web applications. Grid allows you to control the layout by using the classes `.container`, `.row`, `.col`, and others. To change the default media queries, check the `variables.scss` file. The `.s`, `.m` and `.l` classes control the device size to consider the correct amount of columns. Check the classes table for more details.
 
 <img src="https://uploaddeimagens.com.br/images/002/332/138/full/12.png?1568067541" />
 
