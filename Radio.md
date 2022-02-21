@@ -1,5 +1,5 @@
 ### Description
-The radio buttons use a ascii style, with a dot to show which is selected. You can use the `.tui-input-fieldset` class to group the radio button into the fieldset. Check the [[Fieldset]] page for more details.
+The radio buttons use the ascii style, with a dot to show which is selected. You can use the `.tui-input-fieldset` class to group the radio button into the fieldset. Check the [[Fieldset]] page for more details.
 
 <img src="https://uploaddeimagens.com.br/images/002/338/387/full/TuiCss_Radios_Example.png?1568238727" />
 
