@@ -7,7 +7,7 @@ $ npm install tuicss
 ### Download
 If you are not using NPM, you can just download the repository content to your project.
 
-### Importation
+### Import
 To use the library in your web application, you need just to import the files into your html pages with the html importation directives. The files are localizated in dist folder, and this folder has this structure:
 
 ```
