@@ -23,4 +23,4 @@ $warning: rgb(168, 168, 0);
 $info: rgb(0, 168, 168);
 ```
 
-To use this colors on your project, call the `.primary, .secondary, .success, .danger, .warning or .info` classes.
+To use these colors on your project, call the `.primary, .secondary, .success, .danger, .warning or .info` classes.
