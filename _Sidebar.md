@@ -3,6 +3,7 @@
 * [[Examples]]
 * [[Custom Theme]]
 * [[Contributing]]
+* [[Showcase]]
 * Components
   * [[Background]]
   * [[Border]]
