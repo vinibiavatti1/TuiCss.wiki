@@ -27,7 +27,7 @@ These are some examples for component:
 ```
 
 ### Configuration
-For this component there is an specified attribute. Use `data-tab-content` to reference the content element that will be shown when the tab get actived.
+For this component there is an specified attribute. Use `data-tab-content` to reference the content element that will be shown when the tab gets actived.
 
 ### Component Classes
 This is the table with available classes for this component.
