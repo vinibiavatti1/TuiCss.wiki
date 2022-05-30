@@ -12,4 +12,16 @@ We are happy to discover new projects/use cases that use this library. These res
 6. The content will be published here ASAP!
 
 ## Showcase
-Waiting four u!
+
+### Stellar Duel
+
+The game is a smart contracts on Signum blockchain. Players can choose a fleet and fight each others. The web page connects the players and the smart contract, making transactions much easier.
+
+- Author: Rui Deleterium
+- Link: https://stellarduel.space
+
+TuiCSS was a great fit for this project that aimed to be a very simple game to remember the beginning of multiplayer games on the internet during the late 80's.
+
+<img src="https://user-images.githubusercontent.com/54009773/170266796-5aa8c548-5403-4a93-b98e-a1e8c8a1b185.png" alt="Stellar Duel Image 1" width="800"/>
+<img src="https://user-images.githubusercontent.com/54009773/170266813-91f8e119-509e-4669-a1f6-7a0a34821d97.png" alt="Stellar Duel Image 2" width="800"/>
+<img src="https://user-images.githubusercontent.com/54009773/170266826-ca15d811-1f99-40d8-97af-8589ab8722cb.png" alt="Stellar Duel Image 3" width="800"/>
