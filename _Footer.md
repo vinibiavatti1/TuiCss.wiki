@@ -1,1 +1,1 @@
-Copyright &copy; 2021 Vinícius Reif Biavatti
+Copyright &copy; 2022 Vinícius Reif Biavatti
