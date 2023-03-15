@@ -26,7 +26,7 @@
   * [[Shadow]]
   * [[Shortcut]]
   * [[Sidenav]]
-  * [[Statusbar]]
+  * [[Status Bar]]
   * [[Table]]
   * [[Table Grid]]
   * [[Tabs]]
