@@ -19,7 +19,7 @@
   * [[Modal]]
   * [[Navbar]]
   * [[Panel]]
-  * [[Progressbar]]
+  * [[Progress Bar]]
   * [[Radio]]
   * [[Screen]]
   * [[Scrollbar]]
