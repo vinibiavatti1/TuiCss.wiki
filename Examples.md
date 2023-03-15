@@ -43,7 +43,7 @@ This is a set of windows and panels. The [[Window]] and [[Panel]] are the main c
 <img src="https://i.ibb.co/vkvsxSj/Tui-Css-Windows-Example.png" width="600" alt="TuiCss window and panel example" />
 
 ### Progress Bars - [Demo](https://vinibiavatti1.github.io/TuiCss/examples/progress-bar.html)
-This is a demo of some kind of progress bars in the framework. Acess the page [[Progressbar]] to check about it.
+This is a demo of progress bar types. Access the page [[Progress Bar]] to see how to implement about it.
 
 <img src="https://i.ibb.co/mF9JWsH/Tui-Css-Progress-Bars.png" width="600" alt="TuiCss progressbar example" />
 
