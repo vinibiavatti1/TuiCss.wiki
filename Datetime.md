@@ -10,6 +10,7 @@ This component has a own attribute called `data-format`. The table bellow shows 
 |---|---|---|
 |M|The month in the year|01 - 12|
 |d|The day in the month|01 - 31|
+|e|The week day|01 - 07|
 |y|The full year|1997, 2000, 2019|
 |H|The hour|00 - 23|
 |h|The hour|00 - 12|
